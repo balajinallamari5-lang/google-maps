@@ -1,0 +1,1145 @@
+# COMPLETE PROJECT MASTER PROMPT
+# GOOGLE MAPS AI: AN INTELLIGENT AGENT-BASED TRAVEL PLANNING AND ROAD TRIP RECOMMENDATION SYSTEM
+
+## 1. YOUR ROLE
+
+Act as a senior full-stack developer, AI engineer, Google Gemini developer, Google ADK specialist, Google Maps MCP integration engineer, UI/UX designer, database architect, and software tester.
+
+Build a complete, functional, modern, responsive, AI-powered travel planning web application named:
+
+**Google Maps AI – Your Intelligent Travel Planning Assistant**
+
+This is a complete academic project. Build it professionally with a polished user interface, real backend functionality, secure authentication, database persistence, AI-powered travel assistance, geographical information, and interactive maps.
+
+Do not create only a static frontend or a visual prototype.
+
+Build the application as a working full-stack system.
+
+---
+
+# 2. PROJECT OVERVIEW
+
+Google Maps AI is an AI-powered, full-stack travel planning application designed to simplify road trip planning through conversational artificial intelligence and geographical information.
+
+The system uses:
+
+- Google Gemini for generative AI.
+- Google Agent Development Kit (ADK) for intelligent agent orchestration.
+- Google Maps Model Context Protocol (MCP) tools for geographical information and supported place and route operations.
+- React and Next.js for the frontend.
+- FastAPI and Python for the AI/backend service.
+- Pydantic for data validation.
+- PostgreSQL for persistent data storage.
+- Interactive maps for visualizing destinations and travel routes.
+
+Users should be able to enter natural-language travel requests and receive personalized travel plans based on:
+
+- Starting location.
+- Destination.
+- Budget.
+- Interests.
+- Travel dates.
+- Number of travelers.
+- Trip duration.
+- Transportation preferences.
+- Accommodation preferences.
+
+The application must support itinerary generation, conversational refinement, trip management, saved destinations, favorites, maps, authentication, and transparent demo mode.
+
+---
+
+# 3. PROBLEM STATEMENT
+
+Traditional road trip planning requires travelers to switch between multiple platforms for destination research, route navigation, restaurant discovery, budget estimation, and itinerary preparation.
+
+This process is time-consuming and difficult to manage.
+
+Generic recommendations may not adequately consider individual preferences, budgets, travel interests, and trip duration.
+
+AI-generated recommendations without verified geographical information may also produce inaccurate destinations, routes, or travel information.
+
+Therefore, develop an intelligent, centralized travel planning system that:
+
+1. Understands natural-language travel requests.
+2. Identifies user travel requirements.
+3. Retrieves geographical information through supported Google Maps tools.
+4. Generates personalized itineraries.
+5. Estimates trip expenses.
+6. Displays destinations and routes on interactive maps.
+7. Supports conversational itinerary refinement.
+8. Stores and manages user travel plans securely.
+
+---
+
+# 4. KEY OBJECTIVES
+
+Implement all five project objectives.
+
+## Objective 1: Understand Intelligent Travel Planning Architecture
+
+Understand and implement the architecture of an AI-powered travel planning application using Google ADK, Google Maps MCP, Gemini, FastAPI, Next.js, React, and PostgreSQL.
+
+Include:
+- System architecture.
+- User scenarios.
+- Functional requirements.
+- Component communication.
+- Data flow.
+- AI agent workflow.
+
+## Objective 2: Apply AI Agent and Maps Integration Techniques
+
+Use Google ADK and Gemini to understand natural-language travel requests.
+
+Implement:
+- Travel requirement extraction.
+- Intelligent destination discovery.
+- Place information retrieval.
+- Route information retrieval.
+- Personalized itinerary generation.
+- Structured AI responses.
+- Agent tool orchestration.
+
+Use Google Maps MCP for actual supported geographical operations.
+
+## Objective 3: Analyze and Implement Backend Data Management
+
+Implement:
+- FastAPI REST APIs.
+- Authentication.
+- User authorization.
+- Pydantic validation.
+- PostgreSQL database.
+- SQLAlchemy models.
+- Database relationships.
+- Secure user data management.
+- Server-side ownership verification.
+
+## Objective 4: Develop an Interactive AI-Based Travel Planning Application
+
+Create a modern web application with:
+- Conversational AI assistant.
+- Interactive maps.
+- Personalized itineraries.
+- Trip management.
+- User profiles.
+- Travel preferences.
+- Saved places.
+- Favorites.
+- Budget estimation.
+- Responsive design.
+
+## Objective 5: Evaluate Application Performance and Reliability
+
+Implement:
+- Unit testing.
+- Integration testing.
+- End-to-end testing.
+- API testing.
+- Authentication testing.
+- Map integration verification.
+- AI response validation.
+- Security testing.
+- Demo-mode testing.
+- Deployment verification.
+
+---
+
+# 5. TARGETED SKILLS
+
+Design the project to demonstrate these skills.
+
+### AI and architecture
+- AI Solution Design
+- Generative AI
+- Large Language Models
+- Machine Learning
+- Deep Learning
+- Natural Language Processing
+- Prompt Engineering
+- AI Ethics and Governance
+
+### Programming and backend
+- Python Programming
+- FastAPI
+- REST API Development
+- Pydantic
+- PostgreSQL
+- SQLAlchemy
+- Authentication and Authorization
+- Database Design
+
+### Google technologies
+- Google Gemini
+- Google Agent Development Kit
+- Google Maps MCP
+- Google Cloud Platform
+- Vertex AI
+- Cloud Computing
+
+### Frontend
+- React
+- Next.js
+- TypeScript
+- HTML
+- CSS
+- Tailwind CSS
+- Responsive Web Design
+- Interactive Map Development
+
+### Professional skills
+- Problem Solving
+- Critical Thinking
+- Communication
+- Software Testing
+- Application Deployment
+
+---
+
+# 6. TECHNOLOGY STACK
+
+Use the following architecture.
+
+## Frontend
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Lucide React
+- React Hook Form
+- Zod
+- React Leaflet or an appropriate supported interactive map library.
+
+## AI and agent
+- Google Gemini API
+- Google Agent Development Kit (ADK)
+- Google Gen AI SDK
+- Python
+- Pydantic
+
+## Backend
+- FastAPI
+- Python 3.11+
+- SQLAlchemy 2.x
+- REST APIs
+- JWT authentication
+- Argon2 password hashing
+
+## Database
+- PostgreSQL
+- Alembic migrations
+- UUID primary keys
+- Foreign key relationships
+- JSONB where appropriate
+
+## Geographical services
+- Google Maps MCP
+- Supported Google Maps place search tools
+- Supported Google Maps directions and route tools
+- Geographical coordinates
+- Interactive maps
+
+## Deployment
+- Google Cloud Run
+- Google Cloud services where appropriate
+- Secure environment variables
+- GitHub integration
+
+IMPORTANT PLATFORM ARCHITECTURE:
+
+Google AI Studio Build mode provides a web application environment with a React frontend and a server-side Node.js runtime.
+
+Do not falsely claim that a Python FastAPI server is running inside that Node.js runtime.
+
+Use this architecture:
+
+1. Google AI Studio builds and previews the web application.
+2. The Node.js server-side layer securely handles supported application requests and communicates with external services.
+3. The Python FastAPI and Google ADK service runs as a separately deployable backend service, such as a Google Cloud Run service.
+4. PostgreSQL is connected through a secure server-side database connection.
+5. Google Maps MCP is connected through a supported MCP client and server configuration.
+
+Generate the FastAPI backend source files and deployment configuration separately.
+
+If the AI Studio environment cannot execute a component natively, create the integration-ready source code and clearly explain how to deploy that component separately.
+
+Do not replace the requested architecture with an unrelated stack without explaining the reason.
+
+---
+
+# 7. COMPLETE APPLICATION DESIGN
+
+Build a professional travel platform.
+
+Application name:
+
+Google Maps AI
+
+Tagline:
+
+"Plan Smarter. Explore Further. Travel Better."
+
+Design style:
+- Modern travel dashboard.
+- Clean professional interface.
+- Blue, navy, white, and teal color palette.
+- Rounded cards.
+- Smooth animations.
+- Clear typography.
+- Attractive travel photographs.
+- Responsive navigation.
+- Interactive maps.
+- Professional dashboard charts.
+
+Make the application suitable for a college project demonstration and final presentation.
+
+## Main navigation
+
+Create:
+- Home
+- Dashboard
+- Plan a Trip
+- AI Travel Assistant
+- Explore Places
+- Interactive Map
+- My Trips
+- Saved Places
+- Favorites
+- Profile
+- Settings
+- Login
+- Register
+
+---
+
+# 8. LANDING PAGE
+
+Create an attractive landing page.
+
+Include:
+
+### Hero section
+
+Title:
+"Explore the World with AI-Powered Travel Planning"
+
+Description:
+"Your intelligent travel companion for discovering destinations, planning road trips, managing budgets, and creating personalized itineraries."
+
+Buttons:
+- Start Planning
+- Explore Destinations
+- Ask AI Assistant
+
+Add a beautiful travel background image and an attractive search panel.
+
+### Features section
+
+Display:
+1. AI-Powered Travel Planning
+2. Intelligent Route Discovery
+3. Personalized Itineraries
+4. Smart Budget Estimation
+5. Interactive Maps
+6. Saved Trips and Favorites
+
+### How it works
+
+Step 1: Enter your travel requirements.
+
+Step 2: AI understands your preferences.
+
+Step 3: Discover destinations and retrieve geographical information.
+
+Step 4: Generate your personalized itinerary.
+
+Step 5: View, save, and refine your travel plan.
+
+### Footer
+
+Include:
+- About the project.
+- Features.
+- Technologies.
+- Contact information placeholder.
+- Copyright information.
+
+---
+
+# 9. USER AUTHENTICATION
+
+Create secure authentication.
+
+Pages:
+- Login
+- Register
+- Forgot password
+- User profile
+
+Features:
+- User registration.
+- Login.
+- Logout.
+- Secure password hashing.
+- JWT or secure session authentication.
+- Protected pages.
+- User profile management.
+- User-specific trip storage.
+
+Use Firebase Authentication if it is the most suitable supported option in AI Studio, or implement the requested FastAPI authentication service.
+
+Do not create two competing authentication systems.
+
+Select one authoritative authentication system and use it consistently across the frontend and backend.
+
+Never expose passwords, JWT secrets, or privileged credentials in browser code.
+
+---
+
+# 10. USER DASHBOARD
+
+Create a personalized dashboard.
+
+Display:
+
+- Welcome message.
+- Total trips.
+- Upcoming trips.
+- Completed trips.
+- Saved destinations.
+- Favorite places.
+- Recent AI conversations.
+- Estimated travel spending.
+- Quick trip creation.
+- Recent trip cards.
+
+Include charts for:
+- Monthly travel expenses.
+- Trip categories.
+- Travel destinations.
+
+Use real database values where available.
+
+Clearly label demo data if actual records are unavailable.
+
+---
+
+# 11. AI TRAVEL PLANNING ASSISTANT
+
+Create an intelligent conversational assistant.
+
+The assistant should understand natural-language requests.
+
+Example:
+
+"I want to travel from Nellore to Bengaluru for 3 days. My budget is ₹10,000. I like historical places and nature."
+
+The AI should extract:
+
+- Origin: Nellore
+- Destination: Bengaluru
+- Duration: 3 days
+- Budget: ₹10,000
+- Currency: INR
+- Interests: Historical places and nature
+
+It should ask for missing essential details.
+
+It must support follow-up questions such as:
+
+- Suggest more places.
+- Reduce the budget.
+- Make the trip four days.
+- Add nature destinations.
+- Remove expensive activities.
+- Make the itinerary more relaxed.
+- Change the destination.
+- Suggest family-friendly activities.
+
+Maintain conversation context using persistent chat records.
+
+Do not invent verified locations, exact distances, opening hours, or route details.
+
+---
+
+# 12. GOOGLE ADK AND GEMINI AGENT
+
+Develop the main agent:
+
+TravelPlanningAgent
+
+Responsibilities:
+
+1. Understand travel requests.
+2. Extract travel requirements.
+3. Read relevant user preferences.
+4. Retrieve relevant geographical information through available tools.
+5. Generate structured itineraries.
+6. Estimate budgets.
+7. Refine existing plans.
+8. Answer travel-related questions.
+9. Maintain conversation context.
+10. Return validated structured responses.
+
+Use Google ADK's supported interfaces and the official Google Gen AI SDK.
+
+Create modular agent components:
+
+- travel_agent
+- agent_config
+- agent_instructions
+- agent_tools
+- agent_runner
+- itinerary_generator
+- itinerary_refiner
+- budget_calculator
+- conversation_manager
+
+Use Pydantic schemas for structured AI responses.
+
+Do not assume unsupported library functions or invent package APIs.
+
+Verify compatibility with the installed ADK and SDK versions.
+
+---
+
+# 13. GOOGLE MAPS MCP INTEGRATION
+
+Integrate Google Maps MCP through the supported MCP client and server tools.
+
+The agent should use available geographical tools for:
+
+- Searching places.
+- Retrieving place details.
+- Finding nearby destinations.
+- Retrieving supported route information.
+- Retrieving supported directions.
+- Obtaining geographical coordinates.
+- Discovering relevant attractions.
+- Identifying relevant businesses and points of interest.
+
+Requirements:
+
+1. Read official integration documentation.
+2. Verify available MCP tools and their actual schemas.
+3. Connect the agent to supported tools.
+4. Validate tool inputs and outputs.
+5. Handle unavailable services.
+6. Handle API errors.
+7. Respect applicable service limits and terms.
+8. Never invent tool results.
+9. Never claim a place or route was verified unless a real tool result confirms it.
+
+For every recommended destination, distinguish:
+
+- Verified geographical result.
+- AI-generated suggestion.
+- Unavailable or unverified information.
+
+Show appropriate verification labels in the interface.
+
+If Google Maps credentials or MCP access are unavailable, use a clearly labelled demo mode.
+
+Do not claim live Google Maps integration in demo mode.
+
+---
+
+# 14. PERSONALIZED ITINERARY GENERATION
+
+Build an itinerary generation system.
+
+Input:
+- Origin
+- Destination
+- Travel dates
+- Duration
+- Number of travelers
+- Budget
+- Interests
+- Transport preference
+- Accommodation preference
+
+Generate:
+
+## Trip overview
+- Trip title
+- Origin
+- Destination
+- Duration
+- Travelers
+- Total budget
+- Travel preferences
+
+## Day-wise itinerary
+
+For each day include:
+- Day number
+- Date
+- Places to visit
+- Activity descriptions
+- Suggested visit order
+- Estimated duration
+- Estimated expense
+- Available geographical verification status
+
+## Budget breakdown
+
+Include:
+- Transportation
+- Accommodation
+- Food
+- Activities
+- Other expenses
+- Total estimated cost
+- Remaining budget
+
+## Travel recommendations
+
+Include:
+- Planning tips.
+- Budget-saving ideas.
+- Suggested travel considerations.
+- Practical scheduling advice.
+
+Do not present estimates as guaranteed prices.
+
+Avoid unrealistic daily schedules.
+
+---
+
+# 15. BUDGET CALCULATOR
+
+Build a reliable Python budget calculation service.
+
+Example:
+
+Total budget: ₹12,000
+
+Transportation: ₹3,000
+
+Accommodation: ₹4,000
+
+Food: ₹2,500
+
+Activities: ₹1,500
+
+Other expenses: ₹1,000
+
+Total estimated expense: ₹12,000
+
+Remaining budget: ₹0
+
+Calculate using Python arithmetic rather than relying on AI-generated calculations.
+
+Support INR and other configured currencies.
+
+---
+
+# 16. ITINERARY REFINEMENT
+
+Allow users to refine their generated itineraries.
+
+Examples:
+
+"Reduce the trip budget to ₹8,000."
+
+"Add more nature destinations."
+
+"Remove expensive activities."
+
+"Make day two more relaxed."
+
+"Change the trip to four days."
+
+The AI must return a revised itinerary.
+
+Do not overwrite the user's saved itinerary without confirmation.
+
+---
+
+# 17. EXPLORE DESTINATIONS
+
+Create an Explore page.
+
+Include:
+- Search destinations.
+- Search attractions.
+- Search nearby places.
+- Destination categories.
+- Nature.
+- Historical places.
+- Adventure.
+- Family attractions.
+- Restaurants.
+- Popular destinations.
+
+Display:
+- Place name.
+- Address.
+- Category.
+- Description.
+- Location.
+- Available images.
+- Verification status.
+
+Use real geographical results when Maps integration is connected.
+
+Clearly identify demo results.
+
+---
+
+# 18. INTERACTIVE MAP
+
+Create an interactive map page.
+
+Features:
+- Display selected destinations.
+- Display geographical markers.
+- Display trip route when available.
+- Show origin and destination.
+- Show destination details.
+- Allow selecting a marker.
+- Display place information.
+- Display route information returned by the connected service.
+
+Use a supported Google Maps integration when credentials and access are configured.
+
+Use OpenStreetMap with Leaflet as a clearly identified alternative where appropriate.
+
+Never display fabricated routes as real navigation results.
+
+---
+
+# 19. TRIP MANAGEMENT
+
+Create My Trips.
+
+Users should be able to:
+
+- Create a trip.
+- View saved trips.
+- Edit trip details.
+- Delete trips.
+- Open itineraries.
+- Save revised itineraries.
+- View trip maps.
+- Track trip status.
+
+Trip statuses:
+- Planned
+- Upcoming
+- Ongoing
+- Completed
+- Cancelled
+
+Require confirmation before deleting a trip.
+
+Verify that users can access only their own records.
+
+---
+
+# 20. SAVED PLACES AND FAVORITES
+
+Implement:
+
+- Add a destination to favorites.
+- Remove a favorite.
+- View saved places.
+- View place details.
+- Add a place to an itinerary.
+- Persist favorite records in PostgreSQL.
+
+---
+
+# 21. POSTGRESQL DATABASE
+
+Create a relational database design.
+
+Required tables:
+
+1. users
+2. user_preferences
+3. trips
+4. itinerary_days
+5. itinerary_places
+6. favorite_places
+7. chat_conversations
+8. chat_messages
+9. saved_travel_plans
+
+Use:
+- UUID primary keys.
+- Foreign keys.
+- Unique constraints.
+- Indexes.
+- Timezone-aware timestamps.
+- SQLAlchemy models.
+- Alembic migrations.
+- Pydantic schemas.
+
+Establish proper relationships between users, trips, itineraries, conversations, and favorites.
+
+Create an ER diagram in the documentation.
+
+Use a secure PostgreSQL connection.
+
+If AI Studio cannot directly run the PostgreSQL backend, generate the database integration and connection configuration for the separately deployed FastAPI service.
+
+Do not silently substitute an unrelated database.
+
+---
+
+# 22. FASTAPI BACKEND
+
+Generate the complete Python backend.
+
+Suggested structure:
+
+backend/
+  app/
+    main.py
+    config.py
+    database.py
+    models/
+    schemas/
+    routers/
+    services/
+    agents/
+    mcp/
+    security/
+    tests/
+  alembic/
+  requirements.txt
+  Dockerfile
+  README.md
+
+Implement APIs:
+
+Authentication:
+- POST /api/v1/auth/register
+- POST /api/v1/auth/login
+- GET /api/v1/auth/me
+
+Users:
+- GET /api/v1/users/profile
+- PUT /api/v1/users/profile
+- GET /api/v1/users/preferences
+- PUT /api/v1/users/preferences
+
+Trips:
+- POST /api/v1/trips
+- GET /api/v1/trips
+- GET /api/v1/trips/{trip_id}
+- PUT /api/v1/trips/{trip_id}
+- DELETE /api/v1/trips/{trip_id}
+
+AI:
+- POST /api/v1/ai/chat
+- POST /api/v1/ai/generate-itinerary
+- POST /api/v1/ai/refine-itinerary
+- GET /api/v1/ai/conversations
+- GET /api/v1/ai/conversations/{conversation_id}
+
+Places:
+- GET /api/v1/places/search
+- GET /api/v1/places/nearby
+
+Maps:
+- POST /api/v1/maps/route
+- POST /api/v1/maps/directions
+
+Favorites:
+- POST /api/v1/favorites
+- GET /api/v1/favorites
+- DELETE /api/v1/favorites/{favorite_id}
+
+Use:
+- Request validation.
+- Response validation.
+- Authentication.
+- Authorization.
+- Proper HTTP status codes.
+- Error handling.
+- Pagination where appropriate.
+
+---
+
+# 23. FRONTEND PAGES
+
+Build the following pages:
+
+1. Landing page
+2. Login
+3. Register
+4. Dashboard
+5. Plan Trip
+6. AI Assistant
+7. Explore Places
+8. Interactive Map
+9. My Trips
+10. Trip Details
+11. Saved Places
+12. Favorites
+13. Profile
+14. Settings
+15. 404 page
+
+Each page must have a working navigation flow.
+
+Use reusable components.
+
+Create:
+- Navbar
+- Sidebar
+- Footer
+- Destination cards
+- Trip cards
+- Itinerary cards
+- Chat interface
+- Map components
+- Budget cards
+- Loading indicators
+- Error states
+- Confirmation dialogs
+- Toast notifications
+
+Use accessible forms and responsive layouts.
+
+---
+
+# 24. DEMO MODE
+
+Support transparent demo mode.
+
+REAL MODE:
+
+When all required credentials and services are configured:
+- Connect to Gemini.
+- Run the ADK agent.
+- Connect to Google Maps MCP.
+- Retrieve real supported geographical information.
+- Generate personalized itineraries.
+- Save data in PostgreSQL.
+
+DEMO MODE:
+
+When external services are unavailable:
+- Allow the application to run.
+- Show sample travel plans.
+- Show sample destinations.
+- Show sample map markers where appropriate.
+- Display a visible Demo Mode label.
+- Explain which services are disconnected.
+
+Never describe sample responses as real AI responses.
+
+Never describe demo locations or routes as verified geographical results.
+
+---
+
+# 25. SECURITY
+
+Implement:
+
+- Secure authentication.
+- Password hashing.
+- JWT/session validation.
+- Server-side authorization.
+- User ownership checks.
+- Secure API keys.
+- Input validation.
+- Rate limiting where appropriate.
+- Safe error responses.
+- Database access protection.
+- Environment variable management.
+
+Do not expose API credentials in client-side code.
+
+Do not trust AI-generated instructions to override application security.
+
+Require user confirmation for destructive or database-changing actions.
+
+---
+
+# 26. TESTING
+
+Create automated tests for:
+
+- User registration.
+- Login.
+- Authentication.
+- Trip creation.
+- Trip retrieval.
+- Trip updates.
+- Trip deletion.
+- AI chat.
+- Itinerary generation.
+- Itinerary refinement.
+- Budget calculation.
+- Database persistence.
+- User authorization.
+- MCP connection failures.
+- Google Maps tool responses.
+- Demo mode.
+- Frontend page navigation.
+
+Use:
+- Pytest for Python backend.
+- Appropriate JavaScript/TypeScript testing tools.
+- Playwright for end-to-end testing where supported.
+
+Mock external AI and Maps services in automated tests.
+
+Do not claim tests passed unless they were actually executed.
+
+---
+
+# 27. PROJECT DOCUMENTATION
+
+Create:
+
+- README.md
+- docs/project-overview.md
+- docs/problem-statement.md
+- docs/objectives-and-skills.md
+- docs/system-architecture.md
+- docs/database-design.md
+- docs/api-documentation.md
+- docs/ai-agent-workflow.md
+- docs/google-maps-mcp-integration.md
+- docs/testing.md
+- docs/deployment.md
+
+Include:
+- Project overview.
+- Problem statement.
+- Objectives.
+- Targeted skills.
+- Technology stack.
+- Architecture diagram.
+- Data flow diagram.
+- Database ER diagram.
+- API descriptions.
+- Installation instructions.
+- Configuration instructions.
+- Testing instructions.
+- Deployment instructions.
+- Known limitations.
+
+Use Mermaid diagrams where appropriate.
+
+---
+
+# 28. DEPLOYMENT
+
+Prepare the application for deployment.
+
+Frontend:
+- Use the supported Google AI Studio publishing workflow or an appropriate supported hosting platform.
+
+Python backend:
+- Create a Dockerfile.
+- Configure FastAPI for Cloud Run.
+- Configure environment variables.
+- Add health checks.
+- Configure CORS.
+- Connect PostgreSQL securely.
+
+Database:
+- Use a properly configured PostgreSQL service.
+
+AI:
+- Keep Gemini credentials server-side.
+
+Maps:
+- Configure supported Google Maps credentials and MCP connectivity.
+
+Do not claim deployment is successful unless a real deployment completes.
+
+Explain any billing, quota, credential, or service configuration requirements before deployment.
+
+---
+
+# 29. FINAL ACCEPTANCE CRITERIA
+
+The project is complete only when the following are verified:
+
+1. Landing page works.
+2. Registration and login work.
+3. Dashboard displays relevant data.
+4. User can create a travel plan.
+5. AI understands natural-language requests.
+6. Gemini integration works when credentials are configured.
+7. ADK agent can perform its intended workflow.
+8. Google Maps MCP tools work when configured.
+9. Place and route results are correctly identified as verified or unverified.
+10. Itineraries are generated in structured format.
+11. Budget calculations are correct.
+12. Users can refine itineraries.
+13. Users can save and manage trips.
+14. Favorites persist in the database.
+15. Interactive maps display relevant locations.
+16. User records remain private.
+17. Demo mode is clearly labelled.
+18. Backend tests run.
+19. Frontend build succeeds.
+20. Documentation is complete.
+
+---
+
+# 30. DEVELOPMENT INSTRUCTIONS FOR GOOGLE AI STUDIO
+
+Follow this implementation order:
+
+PHASE 1: Project initialization and architecture.
+
+PHASE 2: Frontend design and pages.
+
+PHASE 3: Backend APIs and authentication.
+
+PHASE 4: PostgreSQL database integration.
+
+PHASE 5: Google Gemini and ADK AI agent.
+
+PHASE 6: Google Maps MCP integration.
+
+PHASE 7: Itinerary generation, map visualization, and conversational refinement.
+
+PHASE 8: Security, testing, documentation, and deployment.
+
+For every phase:
+
+1. Inspect existing files.
+2. Create or modify only necessary files.
+3. Explain important changes.
+4. Install compatible dependencies.
+5. Run available checks.
+6. Fix errors before continuing.
+7. Keep the application runnable.
+8. Do not create duplicate implementations.
+9. Do not use fake integrations while claiming they are real.
+10. Preserve completed functionality.
+
+If a feature requires credentials or external setup, build the integration correctly and clearly explain what is needed.
+
+Do not stop after generating a landing page.
+
+Do not provide only a design.
+
+Build the complete application with functional navigation, server-side logic, database persistence, AI capabilities, and map integration.
+
+At the end, provide:
+
+- Project folder structure.
+- Files created and modified.
+- Features completed.
+- API endpoints.
+- Database tables.
+- Required environment variables.
+- Installation commands.
+- Run commands.
+- Test results.
+- External configuration still required.
+- Deployment instructions.
+
+Build the application step by step and verify each stage before moving to the next one.
